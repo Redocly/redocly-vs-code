@@ -202,16 +202,13 @@ The command lints each API in your `redocly.yaml` file and uses the same ignore 
 
 ## Known limitations
 
-- Autocomplete, the API Scorecard, and the Cursor context panel work in YAML files only.
+- Autocomplete and the API Scorecard work in YAML files only.
 - Arazzo, Overlay, and OpenRPC descriptions have no live preview.
 - GraphQL schemas have linting and the live preview only.
-- On [vscode.dev](https://vscode.dev) and [github.dev](https://github.dev), these features are not available: **Find All References**, the **API Tree** view, the API Scorecard, the Cursor context panel, custom plugins, the `htmlTemplate` option, and the commands to add a template, bundle, refresh remote references, sign in, and sign out.
+- On [vscode.dev](https://vscode.dev) and [github.dev](https://github.dev), these features are not available: **Find All References**, the **API Tree** view, the API Scorecard, custom plugins, the `htmlTemplate` option, and the commands to add a template, bundle, refresh remote references, sign in, and sign out.
 - The read-only tab of a remote file has no linting, hover documentation, or navigation.
 - **Find All References** does not search remote files, example values, or keys that the specification does not define.
 - The special characters `/`, `$`, and `#` do not trigger VS Code suggestions, and VS Code does not suggest values inside a snippet.
-- The Cursor context panel is deprecated.
-  A future release replaces it with hover documentation.
-  See [Type hints vs Cursor context](https://redocly.com/docs/vscode/type-hints-vs-cursor-context), and add feedback in the [tracking issue](https://github.com/Redocly/redocly-vs-code/issues/89).
 
 ## Troubleshooting
 
